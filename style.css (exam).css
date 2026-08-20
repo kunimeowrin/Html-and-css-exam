@@ -1,0 +1,18 @@
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color:#ffffff;
+    background-color: #d5aac7;
+    text-align: center;
+}
+h1{
+    background-color: #ffc3e2;
+}
+h2{
+    background-color: #ffcfde;
+}
+img{
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px #ffc6c6;
+
+}
